@@ -1,0 +1,6 @@
+,0
+categories,"['Clothing & Miscellaneous', 'Food Staples & Grains', 'Fruits & Vegetables', 'Meat, Poultry & Dairy', 'Non-Food Essentials', 'Oils, Condiments & Sweeteners', 'Utilities & Transport']"
+threshold,0.7
+outputs_dir,D:\CS Undergrad\sem3\New folder\CitySimilarity_outputs
+detected_years,"['2023', '2024', '2025']"
+use_time_based,True
